@@ -1,0 +1,56 @@
+.hero {
+  padding: 9.6rem 0;
+  display: flex;
+  align-items: center;
+  gap: 9.6rem;
+}
+
+.hero--left {
+  flex-basis: 60%;
+}
+
+.hero--text {
+  font-size: 1.6rem;
+  line-height: 1.9;
+}
+
+.cal--link:link,
+.cal--link:visited {
+  margin-top: 2rem;
+  font-size: 1.7rem;
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 10rem;
+  border: 2px solid var(--color-secondary);
+  color: var(--color-primary);
+  transition: all 0.3s ease;
+  color: var(--color-secondary);
+}
+
+.cal--link:hover,
+.cal--link:active {
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+.hero--right {
+  flex-basis: 40%;
+  position: relative;
+}
+
+.hero--right img {
+  max-width: 100%;
+}
+
+.hero--right__text {
+  display: inline-block;
+  font-size: 1.4rem;
+  font-weight: 500;
+  padding: 1rem 2rem;
+  border: 1px solid var(--color-secondary);
+  color: var(--color-secondary);
+  border-radius: 10rem;
+  position: absolute;
+  top: 40%;
+  right: -10%;
+}

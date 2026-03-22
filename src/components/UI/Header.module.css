@@ -1,0 +1,19 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.button--primary {
+  color: var(--color-primary);
+  font-size: 1.6rem;
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: var(--color-accent);
+  border-radius: 10rem;
+}
+
+.logo--container {
+  width: 6rem;
+  height: 6rem;
+}

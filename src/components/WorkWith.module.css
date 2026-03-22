@@ -1,0 +1,32 @@
+.work-with {
+  padding: 9.6rem 0;
+  background-color: var(--color-accent);
+}
+
+.companies--list {
+  max-width: 70%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4rem;
+}
+
+.company--item {
+  padding: 1rem;
+  border: 1px solid var(--color-secondary);
+  border-radius: 11px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.company--item img {
+  height: 10rem;
+}
+
+.company--item p {
+  font-size: 1.8rem;
+  color: var(--color-secondary);
+}

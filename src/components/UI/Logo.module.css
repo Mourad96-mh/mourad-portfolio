@@ -1,0 +1,6 @@
+/* constrain logo to header line-height */
+.logo {
+  width: 2.4rem; /* = 24 px at 1.6 rem root */
+  height: 2.4rem;
+  flex-shrink: 0; /* prevent flexbox from stretching it */
+}
