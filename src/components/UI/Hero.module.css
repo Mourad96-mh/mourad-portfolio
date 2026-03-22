@@ -54,3 +54,36 @@
   top: 40%;
   right: -10%;
 }
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    gap: 4rem;
+    padding: 6rem 0;
+  }
+
+  .hero--left,
+  .hero--right {
+    flex-basis: 100%;
+  }
+
+  .hero--right__text {
+    right: 0;
+    top: auto;
+    bottom: -1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 4rem 0;
+    gap: 3rem;
+  }
+
+  .hero--right__text {
+    position: static;
+    display: block;
+    margin-top: 1.2rem;
+    text-align: center;
+  }
+}

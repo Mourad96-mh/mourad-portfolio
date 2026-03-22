@@ -89,3 +89,45 @@
 .before {
   transform: translate(-10%, -50%);
 }
+
+@media (max-width: 768px) {
+  .temoignes {
+    padding: 6rem 2rem;
+  }
+
+  .temoignes__container {
+    max-width: 80%;
+  }
+
+  .after {
+    right: 2%;
+  }
+
+  .before {
+    left: 2%;
+  }
+}
+
+@media (max-width: 480px) {
+  .temoignes {
+    padding: 4.8rem 1.6rem;
+  }
+
+  .temoignes__container {
+    max-width: 100%;
+  }
+
+  .after,
+  .before {
+    display: none;
+  }
+
+  .temoignes img {
+    height: 10rem;
+    width: 10rem;
+  }
+
+  .temoignes p {
+    font-size: 1.6rem;
+  }
+}

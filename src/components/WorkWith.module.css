@@ -30,3 +30,27 @@
   font-size: 1.8rem;
   color: var(--color-secondary);
 }
+
+@media (max-width: 768px) {
+  .work-with {
+    padding: 6rem 0;
+  }
+
+  .companies--list {
+    max-width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-with {
+    padding: 4rem 0;
+  }
+
+  .companies--list {
+    max-width: 100%;
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+}

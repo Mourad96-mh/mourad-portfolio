@@ -45,3 +45,25 @@
   max-height: 100%;
   border-radius: 11px;
 }
+
+@media (max-width: 768px) {
+  .choose {
+    padding: 6rem 0;
+  }
+
+  .choose--container {
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .choose--left,
+  .choose--right {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .choose {
+    padding: 4rem 0;
+  }
+}

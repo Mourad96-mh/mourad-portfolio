@@ -54,3 +54,31 @@
   max-width: 100%;
   max-height: 100%;
 }
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 6rem 0;
+  }
+
+  .about {
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .about--left,
+  .about--right {
+    flex-basis: 100%;
+  }
+
+  .cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section {
+    padding: 4rem 0;
+  }
+}

@@ -1,6 +1,37 @@
 .nav {
 }
 
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--color-accent);
+    padding: 1.6rem 5%;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    z-index: 100;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+  }
+
+  .nav--open {
+    display: block;
+  }
+
+  .nav--list {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .nav--link:link,
+  .nav--link:visited {
+    font-size: 1.6rem;
+    display: block;
+    padding: 1.2rem 0.8rem;
+  }
+}
+
 .nav--list {
   display: flex;
   align-items: center;

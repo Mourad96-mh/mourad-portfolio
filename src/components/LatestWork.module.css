@@ -38,10 +38,37 @@
 }
 
 .project--img {
-  /* width: 40rem; */
-  /* height: 20rem; */
-  /* aspect-ratio: 1; */
   max-width: 100%;
   max-height: 100%;
   border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+  .latest {
+    padding: 6rem 0;
+  }
+
+  .projects--list {
+    gap: 6rem;
+  }
+
+  .project--item {
+    flex-direction: column !important;
+    gap: 3.2rem;
+  }
+
+  .project--item__description,
+  .project--item__img {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .latest {
+    padding: 4rem 0;
+  }
+
+  .projects--list {
+    gap: 4.8rem;
+  }
 }
